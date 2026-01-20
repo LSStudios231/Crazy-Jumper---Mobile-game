@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7718367654307558285
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5373305343692956132, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373305343692956132, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.225296
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373305343692956132, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -6.403573
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373305343692956132, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373305343692956132, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.34302434
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373305343692956132, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.021915382
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373305343692956132, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.0086921295
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373305343692956132, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.93903065
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373305343692956132, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0.074
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373305343692956132, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 2.701
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373305343692956132, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -139.864
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373305343692956133, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_Name
+      value: Platform 1 Inclined
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373305343692956134, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_Color.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373305343692956134, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_Color.g
+      value: 0.058823533
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373305343692956134, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}
+      propertyPath: m_Color.r
+      value: 0.9843138
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8c59377bf2ce08b4e8af159f30177ec7, type: 3}

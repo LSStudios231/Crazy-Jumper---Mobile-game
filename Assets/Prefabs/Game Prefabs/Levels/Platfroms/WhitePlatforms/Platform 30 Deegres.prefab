@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7531827437682540267
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1677428547098802532, guid: ecefa02b8ace10144926f3cdd6fb578e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 1e66a12d325386c40a7d811d3f106f4e, type: 3}
+    - target: {fileID: 1677428547098802534, guid: ecefa02b8ace10144926f3cdd6fb578e, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1677428547098802534, guid: ecefa02b8ace10144926f3cdd6fb578e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 18.093903
+      objectReference: {fileID: 0}
+    - target: {fileID: 1677428547098802534, guid: ecefa02b8ace10144926f3cdd6fb578e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -16.644878
+      objectReference: {fileID: 0}
+    - target: {fileID: 1677428547098802534, guid: ecefa02b8ace10144926f3cdd6fb578e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1677428547098802534, guid: ecefa02b8ace10144926f3cdd6fb578e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.17645061
+      objectReference: {fileID: 0}
+    - target: {fileID: 1677428547098802534, guid: ecefa02b8ace10144926f3cdd6fb578e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.014557949
+      objectReference: {fileID: 0}
+    - target: {fileID: 1677428547098802534, guid: ecefa02b8ace10144926f3cdd6fb578e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.018544707
+      objectReference: {fileID: 0}
+    - target: {fileID: 1677428547098802534, guid: ecefa02b8ace10144926f3cdd6fb578e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.98402715
+      objectReference: {fileID: 0}
+    - target: {fileID: 1677428547098802534, guid: ecefa02b8ace10144926f3cdd6fb578e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 2.386
+      objectReference: {fileID: 0}
+    - target: {fileID: 1677428547098802534, guid: ecefa02b8ace10144926f3cdd6fb578e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 1.268
+      objectReference: {fileID: 0}
+    - target: {fileID: 1677428547098802534, guid: ecefa02b8ace10144926f3cdd6fb578e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -200.305
+      objectReference: {fileID: 0}
+    - target: {fileID: 1677428547098802535, guid: ecefa02b8ace10144926f3cdd6fb578e, type: 3}
+      propertyPath: m_Name
+      value: Platform 30 Deegres
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ecefa02b8ace10144926f3cdd6fb578e, type: 3}
