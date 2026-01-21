@@ -42,3 +42,4 @@ If the player hits the beginning of a platform, the run ends.
 ## Notes
 
 Crazy Jumper was my first completed and shipped game project.
+Game screenshots can be found in the images folder.
